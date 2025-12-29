@@ -1,0 +1,2002 @@
+[
+  {
+    "input": "What should I do if a small grease fire starts on my stove?",
+    "output": "Turn off the heat if safe, cover the pan with a metal lid to smother the flames, and never use water. If flames continue, evacuate and call emergency services."
+  },
+  {
+    "input": "How do I escape a smoke-filled room during a house fire?",
+    "output": "Stay low to the floor where the air is clearer, cover your nose and mouth with a cloth, feel doors for heat before opening, and use the nearest safe exit."
+  },
+  {
+    "input": "What is the first thing to do when you smell gas and suspect a gas leak?",
+    "output": "Do not use electrical switches or phones; evacuate immediately, move upwind, and call the gas company or emergency services from a safe location."
+  },
+  {
+    "input": "How should I use a fire extinguisher on an electrical fire?",
+    "output": "Use a Class C or multi-purpose (ABC) extinguisher; approach carefully, aim at the base, squeeze and sweep. If unsure or the fire grows, evacuate and call emergency services."
+  },
+  {
+    "input": "What is the safest way to evacuate during a wildfire?",
+    "output": "Follow official evacuation orders, leave early to avoid being trapped, take an emergency kit, close windows and doors behind you, and drive with headlights on."
+  },
+  {
+    "input": "How do I stop, drop, and roll if my clothes catch fire?",
+    "output": "Stop immediately, drop to the ground covering your face with your hands, and roll back and forth to smother the flames until they go out."
+  },
+  {
+    "input": "What should I keep in a home fire emergency kit?",
+    "output": "Include flashlight, batteries, first-aid kit, mask/cloth, bottled water, important documents, a charged phone power bank, and any necessary medications."
+  },
+  {
+    "input": "How do I respond to a vehicle engine fire while driving?",
+    "output": "Pull over safely, turn off the engine, move everyone away at least 100 feet, and call emergency services—do not attempt to open the hood if the fire is large."
+  },
+  {
+    "input": "How can I reduce the risk of electrical fires in my home?",
+    "output": "Avoid overloaded outlets, replace damaged cords, have professional inspections for old wiring, and use surge protectors for electronics."
+  },
+  {
+    "input": "What steps should I take if a candle causes a fire?",
+    "output": "If small, smother with a lid or use an extinguisher; otherwise evacuate, close doors to limit spread, and call emergency services."
+  },
+  {
+    "input": "Why are unattended cooking and grease fires common, and how to prevent them?",
+    "output": "Cooking left unattended and high heat cause grease to ignite. Stay in the kitchen, keep flammable items away, and use timers."
+  },
+  {
+    "input": "What to do if a clothes dryer starts smoking or sparks?",
+    "output": "Turn it off, unplug if safe, evacuate if smoke or flames appear, and call emergency services. Have dryer vents cleaned regularly."
+  },
+  {
+    "input": "How to make a family escape plan for fires?",
+    "output": "Identify two exits per room, designate a meeting point outside, practice drills, and ensure everyone knows how to call emergency services."
+  },
+  {
+    "input": "How to safely use space heaters to prevent fires?",
+    "output": "Keep them at least 3 feet away from combustibles, never leave running unattended, and use units with tip-over and overheat protection."
+  },
+  {
+    "input": "What to do during an apartment building fire alarm?",
+    "output": "Follow building evacuation procedures, use stairs not elevators, assist those who need help, and wait at the designated assembly area."
+  },
+  {
+    "input": "How should I treat minor burns after extinguishing flames?",
+    "output": "Cool with running water for 10–20 minutes, cover with sterile non-adhesive dressing, and seek medical care for larger or severe burns."
+  },
+  {
+    "input": "How to store flammable liquids safely at home?",
+    "output": "Keep in approved containers, store in a cool ventilated area away from living spaces and ignition sources, and follow label instructions."
+  },
+  {
+    "input": "How can smoke alarms save lives and how often to test them?",
+    "output": "Smoke alarms provide early warning; test monthly, replace batteries yearly, and replace units every 10 years."
+  },
+  {
+    "input": "What to do if a fire breaks out in a high-rise building?",
+    "output": "Follow building-specific fire procedures; if stairwells are safe, evacuate. If trapped, stay in your unit, seal gaps, and signal for help from a window."
+  },
+  {
+    "input": "How to use a fire blanket?",
+    "output": "Place it over the flame to smother small fires or wrap around a person whose clothes are burning; seek medical help afterward."
+  },
+  {
+    "input": "What should I do if there is a fire involving a kitchen stove?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a microwave?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a oven?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a deep fryer?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a barbecue grill?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a electric kettle?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a toaster?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a hair straightener?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a chimney?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a fireplace?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a BBQ?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a campfire?",
+    "output": "Obey evacuation orders, leave early with essential items, keep up-to-date on local alerts, and create defensible space around property. Do not return until authorities say it's safe. Prevention: Follow fire bans, fully extinguish campfires, and clear vegetation around camp sites."
+  },
+  {
+    "input": "What should I do if there is a fire involving a cigarette?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a heating system?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a furnace?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a space heater?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a portable heater?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a lightning strike?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a wildfire near home?",
+    "output": "Obey evacuation orders, leave early with essential items, keep up-to-date on local alerts, and create defensible space around property. Do not return until authorities say it's safe. Prevention: Follow fire bans, fully extinguish campfires, and clear vegetation around camp sites."
+  },
+  {
+    "input": "What should I do if there is a fire involving a forest campfire?",
+    "output": "Obey evacuation orders, leave early with essential items, keep up-to-date on local alerts, and create defensible space around property. Do not return until authorities say it's safe. Prevention: Follow fire bans, fully extinguish campfires, and clear vegetation around camp sites."
+  },
+  {
+    "input": "What should I do if there is a fire involving a chemical spill?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a laboratory fire?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a warehouse fire?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a factory machinery?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a battery (lithium-ion) fire?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a solar panel fire?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a overloaded power strip?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a extension cord?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a frayed wire?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a electrical outlet sparks?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a transformer fire?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a car battery?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a lawn mower?",
+    "output": "Pull over or stop equipment safely, turn off engine, move away from the vehicle, keep bystanders back, and call emergency services. Do not open the hood if flames are present. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a garbage fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a trash can?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a electrical appliance left on?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a children playing with matches?",
+    "output": "Remove children from the area, extinguish small flames safely, teach fire safety, and store matches and lighters out of reach. Fireworks should only be used in legal, safe settings. Prevention: Keep matches and lighters out of reach and use fireworks only in safe areas with adult supervision."
+  },
+  {
+    "input": "What should I do if there is a fire involving a children playing with lighters?",
+    "output": "Remove children from the area, extinguish small flames safely, teach fire safety, and store matches and lighters out of reach. Fireworks should only be used in legal, safe settings. Prevention: Keep matches and lighters out of reach and use fireworks only in safe areas with adult supervision."
+  },
+  {
+    "input": "What should I do if there is a fire involving a fireworks?",
+    "output": "Remove children from the area, extinguish small flames safely, teach fire safety, and store matches and lighters out of reach. Fireworks should only be used in legal, safe settings. Prevention: Keep matches and lighters out of reach and use fireworks only in safe areas with adult supervision."
+  },
+  {
+    "input": "What should I do if there is a fire involving a sparklers?",
+    "output": "Remove children from the area, extinguish small flames safely, teach fire safety, and store matches and lighters out of reach. Fireworks should only be used in legal, safe settings. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a BBQ flare-up?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a grease trap fire (restaurant)?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a restaurant deep fryer?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a oil heater?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a space heater tip-over?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a gas stove without flame?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a pilot light out?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a propane cylinder leak?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a camping stove leak?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a boat engine fire?",
+    "output": "Pull over or stop equipment safely, turn off engine, move away from the vehicle, keep bystanders back, and call emergency services. Do not open the hood if flames are present. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a garage fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a attic fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a sofa/couch fire?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a mattress fire?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a curtain catching fire?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a dryer lint fire?",
+    "output": "Turn off and unplug if you see smoke, avoid using until inspected, and clean lint filters and vents regularly to prevent fires. Prevention: Clean lint traps and dryer vents regularly."
+  },
+  {
+    "input": "What should I do if there is a fire involving a clothes pile?",
+    "output": "Turn off and unplug if you see smoke, avoid using until inspected, and clean lint filters and vents regularly to prevent fires. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a battery charger left plugged?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a solar inverter fire?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a electric vehicle charging fire?",
+    "output": "Pull over or stop equipment safely, turn off engine, move away from the vehicle, keep bystanders back, and call emergency services. Do not open the hood if flames are present. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a public building fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a school laboratory fire?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a hospital equipment fire?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a shopping mall fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a theatre/cinema fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a concert stage fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a battery pack in pocket?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a laptop overheating?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a phone left under pillow?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a burning smell with no visible flame?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a wildland urban interface?",
+    "output": "Obey evacuation orders, leave early with essential items, keep up-to-date on local alerts, and create defensible space around property. Do not return until authorities say it's safe. Prevention: Follow fire bans, fully extinguish campfires, and clear vegetation around camp sites."
+  },
+  {
+    "input": "What should I do if there is a fire involving a power outage then smell of burning?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a candle near decorations?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Keep candles and decorations away from flammable materials and supervise them."
+  },
+  {
+    "input": "What should I do if there is a fire involving a Christmas tree fire?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Keep candles and decorations away from flammable materials and supervise them."
+  },
+  {
+    "input": "What should I do if there is a fire involving a decorative lights overheating?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Keep candles and decorations away from flammable materials and supervise them."
+  },
+  {
+    "input": "What should I do if there is a fire involving a BBQ gas line rupture?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a car crash leading to fire?",
+    "output": "Pull over or stop equipment safely, turn off engine, move away from the vehicle, keep bystanders back, and call emergency services. Do not open the hood if flames are present. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a motorbike fire?",
+    "output": "Pull over or stop equipment safely, turn off engine, move away from the vehicle, keep bystanders back, and call emergency services. Do not open the hood if flames are present. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a tractor/equipment fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a chemical reaction fire?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a flash fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a kitchen stove?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a microwave?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a oven?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a deep fryer?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a barbecue grill?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a electric kettle?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a toaster?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a hair straightener?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a chimney?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a fireplace?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a BBQ?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a campfire?",
+    "output": "Obey evacuation orders, leave early with essential items, keep up-to-date on local alerts, and create defensible space around property. Do not return until authorities say it's safe. Prevention: Follow fire bans, fully extinguish campfires, and clear vegetation around camp sites."
+  },
+  {
+    "input": "What should I do if there is a fire involving a cigarette?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a heating system?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a furnace?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a space heater?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a portable heater?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a lightning strike?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a wildfire near home?",
+    "output": "Obey evacuation orders, leave early with essential items, keep up-to-date on local alerts, and create defensible space around property. Do not return until authorities say it's safe. Prevention: Follow fire bans, fully extinguish campfires, and clear vegetation around camp sites."
+  },
+  {
+    "input": "What should I do if there is a fire involving a forest campfire?",
+    "output": "Obey evacuation orders, leave early with essential items, keep up-to-date on local alerts, and create defensible space around property. Do not return until authorities say it's safe. Prevention: Follow fire bans, fully extinguish campfires, and clear vegetation around camp sites."
+  },
+  {
+    "input": "What should I do if there is a fire involving a chemical spill?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a laboratory fire?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a warehouse fire?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a factory machinery?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a battery (lithium-ion) fire?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a solar panel fire?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a overloaded power strip?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a extension cord?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a frayed wire?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a electrical outlet sparks?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a transformer fire?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a car battery?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a lawn mower?",
+    "output": "Pull over or stop equipment safely, turn off engine, move away from the vehicle, keep bystanders back, and call emergency services. Do not open the hood if flames are present. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a garbage fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a trash can?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a electrical appliance left on?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a children playing with matches?",
+    "output": "Remove children from the area, extinguish small flames safely, teach fire safety, and store matches and lighters out of reach. Fireworks should only be used in legal, safe settings. Prevention: Keep matches and lighters out of reach and use fireworks only in safe areas with adult supervision."
+  },
+  {
+    "input": "What should I do if there is a fire involving a children playing with lighters?",
+    "output": "Remove children from the area, extinguish small flames safely, teach fire safety, and store matches and lighters out of reach. Fireworks should only be used in legal, safe settings. Prevention: Keep matches and lighters out of reach and use fireworks only in safe areas with adult supervision."
+  },
+  {
+    "input": "What should I do if there is a fire involving a fireworks?",
+    "output": "Remove children from the area, extinguish small flames safely, teach fire safety, and store matches and lighters out of reach. Fireworks should only be used in legal, safe settings. Prevention: Keep matches and lighters out of reach and use fireworks only in safe areas with adult supervision."
+  },
+  {
+    "input": "What should I do if there is a fire involving a sparklers?",
+    "output": "Remove children from the area, extinguish small flames safely, teach fire safety, and store matches and lighters out of reach. Fireworks should only be used in legal, safe settings. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a BBQ flare-up?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a grease trap fire (restaurant)?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a restaurant deep fryer?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a oil heater?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a space heater tip-over?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a gas stove without flame?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a pilot light out?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a propane cylinder leak?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a camping stove leak?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a boat engine fire?",
+    "output": "Pull over or stop equipment safely, turn off engine, move away from the vehicle, keep bystanders back, and call emergency services. Do not open the hood if flames are present. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a garage fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a attic fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a sofa/couch fire?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a mattress fire?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a curtain catching fire?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a dryer lint fire?",
+    "output": "Turn off and unplug if you see smoke, avoid using until inspected, and clean lint filters and vents regularly to prevent fires. Prevention: Clean lint traps and dryer vents regularly."
+  },
+  {
+    "input": "What should I do if there is a fire involving a clothes pile?",
+    "output": "Turn off and unplug if you see smoke, avoid using until inspected, and clean lint filters and vents regularly to prevent fires. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a battery charger left plugged?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a solar inverter fire?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a electric vehicle charging fire?",
+    "output": "Pull over or stop equipment safely, turn off engine, move away from the vehicle, keep bystanders back, and call emergency services. Do not open the hood if flames are present. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a public building fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a school laboratory fire?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a hospital equipment fire?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a shopping mall fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a theatre/cinema fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a concert stage fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a battery pack in pocket?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a laptop overheating?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a phone left under pillow?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a burning smell with no visible flame?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a wildland urban interface?",
+    "output": "Obey evacuation orders, leave early with essential items, keep up-to-date on local alerts, and create defensible space around property. Do not return until authorities say it's safe. Prevention: Follow fire bans, fully extinguish campfires, and clear vegetation around camp sites."
+  },
+  {
+    "input": "What should I do if there is a fire involving a power outage then smell of burning?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a candle near decorations?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Keep candles and decorations away from flammable materials and supervise them."
+  },
+  {
+    "input": "What should I do if there is a fire involving a Christmas tree fire?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Keep candles and decorations away from flammable materials and supervise them."
+  },
+  {
+    "input": "What should I do if there is a fire involving a decorative lights overheating?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Keep candles and decorations away from flammable materials and supervise them."
+  },
+  {
+    "input": "What should I do if there is a fire involving a BBQ gas line rupture?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a car crash leading to fire?",
+    "output": "Pull over or stop equipment safely, turn off engine, move away from the vehicle, keep bystanders back, and call emergency services. Do not open the hood if flames are present. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a motorbike fire?",
+    "output": "Pull over or stop equipment safely, turn off engine, move away from the vehicle, keep bystanders back, and call emergency services. Do not open the hood if flames are present. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a tractor/equipment fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a chemical reaction fire?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a flash fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a kitchen stove?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a microwave?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a oven?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a deep fryer?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a barbecue grill?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a electric kettle?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a toaster?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a hair straightener?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a chimney?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a fireplace?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a BBQ?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a campfire?",
+    "output": "Obey evacuation orders, leave early with essential items, keep up-to-date on local alerts, and create defensible space around property. Do not return until authorities say it's safe. Prevention: Follow fire bans, fully extinguish campfires, and clear vegetation around camp sites."
+  },
+  {
+    "input": "What should I do if there is a fire involving a cigarette?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a heating system?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a furnace?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a space heater?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a portable heater?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a lightning strike?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a wildfire near home?",
+    "output": "Obey evacuation orders, leave early with essential items, keep up-to-date on local alerts, and create defensible space around property. Do not return until authorities say it's safe. Prevention: Follow fire bans, fully extinguish campfires, and clear vegetation around camp sites."
+  },
+  {
+    "input": "What should I do if there is a fire involving a forest campfire?",
+    "output": "Obey evacuation orders, leave early with essential items, keep up-to-date on local alerts, and create defensible space around property. Do not return until authorities say it's safe. Prevention: Follow fire bans, fully extinguish campfires, and clear vegetation around camp sites."
+  },
+  {
+    "input": "What should I do if there is a fire involving a chemical spill?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a laboratory fire?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a warehouse fire?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a factory machinery?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a battery (lithium-ion) fire?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a solar panel fire?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a overloaded power strip?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a extension cord?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a frayed wire?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a electrical outlet sparks?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a transformer fire?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a car battery?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a lawn mower?",
+    "output": "Pull over or stop equipment safely, turn off engine, move away from the vehicle, keep bystanders back, and call emergency services. Do not open the hood if flames are present. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a garbage fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a trash can?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a electrical appliance left on?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a children playing with matches?",
+    "output": "Remove children from the area, extinguish small flames safely, teach fire safety, and store matches and lighters out of reach. Fireworks should only be used in legal, safe settings. Prevention: Keep matches and lighters out of reach and use fireworks only in safe areas with adult supervision."
+  },
+  {
+    "input": "What should I do if there is a fire involving a children playing with lighters?",
+    "output": "Remove children from the area, extinguish small flames safely, teach fire safety, and store matches and lighters out of reach. Fireworks should only be used in legal, safe settings. Prevention: Keep matches and lighters out of reach and use fireworks only in safe areas with adult supervision."
+  },
+  {
+    "input": "What should I do if there is a fire involving a fireworks?",
+    "output": "Remove children from the area, extinguish small flames safely, teach fire safety, and store matches and lighters out of reach. Fireworks should only be used in legal, safe settings. Prevention: Keep matches and lighters out of reach and use fireworks only in safe areas with adult supervision."
+  },
+  {
+    "input": "What should I do if there is a fire involving a sparklers?",
+    "output": "Remove children from the area, extinguish small flames safely, teach fire safety, and store matches and lighters out of reach. Fireworks should only be used in legal, safe settings. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a BBQ flare-up?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a grease trap fire (restaurant)?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a restaurant deep fryer?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a oil heater?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a space heater tip-over?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a gas stove without flame?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a pilot light out?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a propane cylinder leak?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a camping stove leak?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a boat engine fire?",
+    "output": "Pull over or stop equipment safely, turn off engine, move away from the vehicle, keep bystanders back, and call emergency services. Do not open the hood if flames are present. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a garage fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a attic fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a sofa/couch fire?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a mattress fire?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a curtain catching fire?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a dryer lint fire?",
+    "output": "Turn off and unplug if you see smoke, avoid using until inspected, and clean lint filters and vents regularly to prevent fires. Prevention: Clean lint traps and dryer vents regularly."
+  },
+  {
+    "input": "What should I do if there is a fire involving a clothes pile?",
+    "output": "Turn off and unplug if you see smoke, avoid using until inspected, and clean lint filters and vents regularly to prevent fires. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a battery charger left plugged?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a solar inverter fire?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a electric vehicle charging fire?",
+    "output": "Pull over or stop equipment safely, turn off engine, move away from the vehicle, keep bystanders back, and call emergency services. Do not open the hood if flames are present. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a public building fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a school laboratory fire?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a hospital equipment fire?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a shopping mall fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a theatre/cinema fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a concert stage fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a battery pack in pocket?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a laptop overheating?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a phone left under pillow?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a burning smell with no visible flame?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a wildland urban interface?",
+    "output": "Obey evacuation orders, leave early with essential items, keep up-to-date on local alerts, and create defensible space around property. Do not return until authorities say it's safe. Prevention: Follow fire bans, fully extinguish campfires, and clear vegetation around camp sites."
+  },
+  {
+    "input": "What should I do if there is a fire involving a power outage then smell of burning?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a candle near decorations?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Keep candles and decorations away from flammable materials and supervise them."
+  },
+  {
+    "input": "What should I do if there is a fire involving a Christmas tree fire?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Keep candles and decorations away from flammable materials and supervise them."
+  },
+  {
+    "input": "What should I do if there is a fire involving a decorative lights overheating?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Keep candles and decorations away from flammable materials and supervise them."
+  },
+  {
+    "input": "What should I do if there is a fire involving a BBQ gas line rupture?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a car crash leading to fire?",
+    "output": "Pull over or stop equipment safely, turn off engine, move away from the vehicle, keep bystanders back, and call emergency services. Do not open the hood if flames are present. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a motorbike fire?",
+    "output": "Pull over or stop equipment safely, turn off engine, move away from the vehicle, keep bystanders back, and call emergency services. Do not open the hood if flames are present. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a tractor/equipment fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a chemical reaction fire?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a flash fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a kitchen stove?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a microwave?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a oven?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a deep fryer?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a barbecue grill?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a electric kettle?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a toaster?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a hair straightener?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a chimney?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a fireplace?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a BBQ?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a campfire?",
+    "output": "Obey evacuation orders, leave early with essential items, keep up-to-date on local alerts, and create defensible space around property. Do not return until authorities say it's safe. Prevention: Follow fire bans, fully extinguish campfires, and clear vegetation around camp sites."
+  },
+  {
+    "input": "What should I do if there is a fire involving a cigarette?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a heating system?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a furnace?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a space heater?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a portable heater?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a lightning strike?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a wildfire near home?",
+    "output": "Obey evacuation orders, leave early with essential items, keep up-to-date on local alerts, and create defensible space around property. Do not return until authorities say it's safe. Prevention: Follow fire bans, fully extinguish campfires, and clear vegetation around camp sites."
+  },
+  {
+    "input": "What should I do if there is a fire involving a forest campfire?",
+    "output": "Obey evacuation orders, leave early with essential items, keep up-to-date on local alerts, and create defensible space around property. Do not return until authorities say it's safe. Prevention: Follow fire bans, fully extinguish campfires, and clear vegetation around camp sites."
+  },
+  {
+    "input": "What should I do if there is a fire involving a chemical spill?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a laboratory fire?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a warehouse fire?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a factory machinery?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a battery (lithium-ion) fire?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a solar panel fire?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a overloaded power strip?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a extension cord?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a frayed wire?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a electrical outlet sparks?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a transformer fire?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a car battery?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a lawn mower?",
+    "output": "Pull over or stop equipment safely, turn off engine, move away from the vehicle, keep bystanders back, and call emergency services. Do not open the hood if flames are present. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a garbage fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a trash can?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a electrical appliance left on?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a children playing with matches?",
+    "output": "Remove children from the area, extinguish small flames safely, teach fire safety, and store matches and lighters out of reach. Fireworks should only be used in legal, safe settings. Prevention: Keep matches and lighters out of reach and use fireworks only in safe areas with adult supervision."
+  },
+  {
+    "input": "What should I do if there is a fire involving a children playing with lighters?",
+    "output": "Remove children from the area, extinguish small flames safely, teach fire safety, and store matches and lighters out of reach. Fireworks should only be used in legal, safe settings. Prevention: Keep matches and lighters out of reach and use fireworks only in safe areas with adult supervision."
+  },
+  {
+    "input": "What should I do if there is a fire involving a fireworks?",
+    "output": "Remove children from the area, extinguish small flames safely, teach fire safety, and store matches and lighters out of reach. Fireworks should only be used in legal, safe settings. Prevention: Keep matches and lighters out of reach and use fireworks only in safe areas with adult supervision."
+  },
+  {
+    "input": "What should I do if there is a fire involving a sparklers?",
+    "output": "Remove children from the area, extinguish small flames safely, teach fire safety, and store matches and lighters out of reach. Fireworks should only be used in legal, safe settings. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a BBQ flare-up?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a grease trap fire (restaurant)?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a restaurant deep fryer?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a oil heater?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a space heater tip-over?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a gas stove without flame?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a pilot light out?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a propane cylinder leak?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a camping stove leak?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a boat engine fire?",
+    "output": "Pull over or stop equipment safely, turn off engine, move away from the vehicle, keep bystanders back, and call emergency services. Do not open the hood if flames are present. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a garage fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a attic fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a sofa/couch fire?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a mattress fire?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a curtain catching fire?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a dryer lint fire?",
+    "output": "Turn off and unplug if you see smoke, avoid using until inspected, and clean lint filters and vents regularly to prevent fires. Prevention: Clean lint traps and dryer vents regularly."
+  },
+  {
+    "input": "What should I do if there is a fire involving a clothes pile?",
+    "output": "Turn off and unplug if you see smoke, avoid using until inspected, and clean lint filters and vents regularly to prevent fires. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a battery charger left plugged?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a solar inverter fire?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a electric vehicle charging fire?",
+    "output": "Pull over or stop equipment safely, turn off engine, move away from the vehicle, keep bystanders back, and call emergency services. Do not open the hood if flames are present. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a public building fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a school laboratory fire?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a hospital equipment fire?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a shopping mall fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a theatre/cinema fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a concert stage fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a battery pack in pocket?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a laptop overheating?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a phone left under pillow?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a burning smell with no visible flame?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a wildland urban interface?",
+    "output": "Obey evacuation orders, leave early with essential items, keep up-to-date on local alerts, and create defensible space around property. Do not return until authorities say it's safe. Prevention: Follow fire bans, fully extinguish campfires, and clear vegetation around camp sites."
+  },
+  {
+    "input": "What should I do if there is a fire involving a power outage then smell of burning?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a candle near decorations?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Keep candles and decorations away from flammable materials and supervise them."
+  },
+  {
+    "input": "What should I do if there is a fire involving a Christmas tree fire?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Keep candles and decorations away from flammable materials and supervise them."
+  },
+  {
+    "input": "What should I do if there is a fire involving a decorative lights overheating?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Keep candles and decorations away from flammable materials and supervise them."
+  },
+  {
+    "input": "What should I do if there is a fire involving a BBQ gas line rupture?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a car crash leading to fire?",
+    "output": "Pull over or stop equipment safely, turn off engine, move away from the vehicle, keep bystanders back, and call emergency services. Do not open the hood if flames are present. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a motorbike fire?",
+    "output": "Pull over or stop equipment safely, turn off engine, move away from the vehicle, keep bystanders back, and call emergency services. Do not open the hood if flames are present. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a tractor/equipment fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a chemical reaction fire?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a flash fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a kitchen stove?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a microwave?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a oven?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a deep fryer?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a barbecue grill?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a electric kettle?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a toaster?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a hair straightener?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a chimney?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a fireplace?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a BBQ?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a campfire?",
+    "output": "Obey evacuation orders, leave early with essential items, keep up-to-date on local alerts, and create defensible space around property. Do not return until authorities say it's safe. Prevention: Follow fire bans, fully extinguish campfires, and clear vegetation around camp sites."
+  },
+  {
+    "input": "What should I do if there is a fire involving a cigarette?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a heating system?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a furnace?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a space heater?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a portable heater?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a lightning strike?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a wildfire near home?",
+    "output": "Obey evacuation orders, leave early with essential items, keep up-to-date on local alerts, and create defensible space around property. Do not return until authorities say it's safe. Prevention: Follow fire bans, fully extinguish campfires, and clear vegetation around camp sites."
+  },
+  {
+    "input": "What should I do if there is a fire involving a forest campfire?",
+    "output": "Obey evacuation orders, leave early with essential items, keep up-to-date on local alerts, and create defensible space around property. Do not return until authorities say it's safe. Prevention: Follow fire bans, fully extinguish campfires, and clear vegetation around camp sites."
+  },
+  {
+    "input": "What should I do if there is a fire involving a chemical spill?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a laboratory fire?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a warehouse fire?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a factory machinery?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a battery (lithium-ion) fire?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a solar panel fire?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a overloaded power strip?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a extension cord?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a frayed wire?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a electrical outlet sparks?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a transformer fire?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a car battery?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a lawn mower?",
+    "output": "Pull over or stop equipment safely, turn off engine, move away from the vehicle, keep bystanders back, and call emergency services. Do not open the hood if flames are present. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a garbage fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a trash can?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a electrical appliance left on?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a children playing with matches?",
+    "output": "Remove children from the area, extinguish small flames safely, teach fire safety, and store matches and lighters out of reach. Fireworks should only be used in legal, safe settings. Prevention: Keep matches and lighters out of reach and use fireworks only in safe areas with adult supervision."
+  },
+  {
+    "input": "What should I do if there is a fire involving a children playing with lighters?",
+    "output": "Remove children from the area, extinguish small flames safely, teach fire safety, and store matches and lighters out of reach. Fireworks should only be used in legal, safe settings. Prevention: Keep matches and lighters out of reach and use fireworks only in safe areas with adult supervision."
+  },
+  {
+    "input": "What should I do if there is a fire involving a fireworks?",
+    "output": "Remove children from the area, extinguish small flames safely, teach fire safety, and store matches and lighters out of reach. Fireworks should only be used in legal, safe settings. Prevention: Keep matches and lighters out of reach and use fireworks only in safe areas with adult supervision."
+  },
+  {
+    "input": "What should I do if there is a fire involving a sparklers?",
+    "output": "Remove children from the area, extinguish small flames safely, teach fire safety, and store matches and lighters out of reach. Fireworks should only be used in legal, safe settings. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a BBQ flare-up?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a grease trap fire (restaurant)?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a restaurant deep fryer?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a oil heater?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a space heater tip-over?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a gas stove without flame?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a pilot light out?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a propane cylinder leak?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a camping stove leak?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a boat engine fire?",
+    "output": "Pull over or stop equipment safely, turn off engine, move away from the vehicle, keep bystanders back, and call emergency services. Do not open the hood if flames are present. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a garage fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a attic fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a sofa/couch fire?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a mattress fire?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a curtain catching fire?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a dryer lint fire?",
+    "output": "Turn off and unplug if you see smoke, avoid using until inspected, and clean lint filters and vents regularly to prevent fires. Prevention: Clean lint traps and dryer vents regularly."
+  },
+  {
+    "input": "What should I do if there is a fire involving a clothes pile?",
+    "output": "Turn off and unplug if you see smoke, avoid using until inspected, and clean lint filters and vents regularly to prevent fires. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a battery charger left plugged?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a solar inverter fire?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a electric vehicle charging fire?",
+    "output": "Pull over or stop equipment safely, turn off engine, move away from the vehicle, keep bystanders back, and call emergency services. Do not open the hood if flames are present. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a public building fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a school laboratory fire?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a hospital equipment fire?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a shopping mall fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a theatre/cinema fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a concert stage fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a battery pack in pocket?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a laptop overheating?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a phone left under pillow?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a burning smell with no visible flame?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a wildland urban interface?",
+    "output": "Obey evacuation orders, leave early with essential items, keep up-to-date on local alerts, and create defensible space around property. Do not return until authorities say it's safe. Prevention: Follow fire bans, fully extinguish campfires, and clear vegetation around camp sites."
+  },
+  {
+    "input": "What should I do if there is a fire involving a power outage then smell of burning?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a candle near decorations?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Keep candles and decorations away from flammable materials and supervise them."
+  },
+  {
+    "input": "What should I do if there is a fire involving a Christmas tree fire?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Keep candles and decorations away from flammable materials and supervise them."
+  },
+  {
+    "input": "What should I do if there is a fire involving a decorative lights overheating?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Keep candles and decorations away from flammable materials and supervise them."
+  },
+  {
+    "input": "What should I do if there is a fire involving a BBQ gas line rupture?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a car crash leading to fire?",
+    "output": "Pull over or stop equipment safely, turn off engine, move away from the vehicle, keep bystanders back, and call emergency services. Do not open the hood if flames are present. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a motorbike fire?",
+    "output": "Pull over or stop equipment safely, turn off engine, move away from the vehicle, keep bystanders back, and call emergency services. Do not open the hood if flames are present. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a tractor/equipment fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a chemical reaction fire?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a flash fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a kitchen stove?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a microwave?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a oven?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a deep fryer?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a barbecue grill?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a electric kettle?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a toaster?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a hair straightener?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a chimney?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a fireplace?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a BBQ?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a campfire?",
+    "output": "Obey evacuation orders, leave early with essential items, keep up-to-date on local alerts, and create defensible space around property. Do not return until authorities say it's safe. Prevention: Follow fire bans, fully extinguish campfires, and clear vegetation around camp sites."
+  },
+  {
+    "input": "What should I do if there is a fire involving a cigarette?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a heating system?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a furnace?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a space heater?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a portable heater?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a lightning strike?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a wildfire near home?",
+    "output": "Obey evacuation orders, leave early with essential items, keep up-to-date on local alerts, and create defensible space around property. Do not return until authorities say it's safe. Prevention: Follow fire bans, fully extinguish campfires, and clear vegetation around camp sites."
+  },
+  {
+    "input": "What should I do if there is a fire involving a forest campfire?",
+    "output": "Obey evacuation orders, leave early with essential items, keep up-to-date on local alerts, and create defensible space around property. Do not return until authorities say it's safe. Prevention: Follow fire bans, fully extinguish campfires, and clear vegetation around camp sites."
+  },
+  {
+    "input": "What should I do if there is a fire involving a chemical spill?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a laboratory fire?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a warehouse fire?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a factory machinery?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a battery (lithium-ion) fire?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a solar panel fire?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a overloaded power strip?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a extension cord?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a frayed wire?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a electrical outlet sparks?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a transformer fire?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a car battery?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a lawn mower?",
+    "output": "Pull over or stop equipment safely, turn off engine, move away from the vehicle, keep bystanders back, and call emergency services. Do not open the hood if flames are present. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a garbage fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a trash can?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a electrical appliance left on?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a children playing with matches?",
+    "output": "Remove children from the area, extinguish small flames safely, teach fire safety, and store matches and lighters out of reach. Fireworks should only be used in legal, safe settings. Prevention: Keep matches and lighters out of reach and use fireworks only in safe areas with adult supervision."
+  },
+  {
+    "input": "What should I do if there is a fire involving a children playing with lighters?",
+    "output": "Remove children from the area, extinguish small flames safely, teach fire safety, and store matches and lighters out of reach. Fireworks should only be used in legal, safe settings. Prevention: Keep matches and lighters out of reach and use fireworks only in safe areas with adult supervision."
+  },
+  {
+    "input": "What should I do if there is a fire involving a fireworks?",
+    "output": "Remove children from the area, extinguish small flames safely, teach fire safety, and store matches and lighters out of reach. Fireworks should only be used in legal, safe settings. Prevention: Keep matches and lighters out of reach and use fireworks only in safe areas with adult supervision."
+  },
+  {
+    "input": "What should I do if there is a fire involving a sparklers?",
+    "output": "Remove children from the area, extinguish small flames safely, teach fire safety, and store matches and lighters out of reach. Fireworks should only be used in legal, safe settings. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a BBQ flare-up?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a grease trap fire (restaurant)?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a restaurant deep fryer?",
+    "output": "Shut off heat if safe, smother with a lid or use an appropriate extinguisher; never use water on oil/grease fires. Evacuate and call emergency services if it grows. Prevention: Never leave cooking unattended and keep a lid nearby."
+  },
+  {
+    "input": "What should I do if there is a fire involving a oil heater?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a space heater tip-over?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a gas stove without flame?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a pilot light out?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a propane cylinder leak?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a camping stove leak?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a boat engine fire?",
+    "output": "Pull over or stop equipment safely, turn off engine, move away from the vehicle, keep bystanders back, and call emergency services. Do not open the hood if flames are present. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a garage fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a attic fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a sofa/couch fire?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a mattress fire?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a curtain catching fire?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a dryer lint fire?",
+    "output": "Turn off and unplug if you see smoke, avoid using until inspected, and clean lint filters and vents regularly to prevent fires. Prevention: Clean lint traps and dryer vents regularly."
+  },
+  {
+    "input": "What should I do if there is a fire involving a clothes pile?",
+    "output": "Turn off and unplug if you see smoke, avoid using until inspected, and clean lint filters and vents regularly to prevent fires. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a battery charger left plugged?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a solar inverter fire?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a electric vehicle charging fire?",
+    "output": "Pull over or stop equipment safely, turn off engine, move away from the vehicle, keep bystanders back, and call emergency services. Do not open the hood if flames are present. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a public building fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a school laboratory fire?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a hospital equipment fire?",
+    "output": "Follow facility emergency procedures, evacuate as directed, avoid inhaling fumes, and inform responders about chemicals present. Only trained personnel should attempt firefighting. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a shopping mall fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a theatre/cinema fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a concert stage fire?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a battery pack in pocket?",
+    "output": "Disconnect power if it's safe to do so (turn off breaker); use a Class C or ABC extinguisher for electrical fires. If lithium battery involved, keep distance and call professionals. Prevention: Replace damaged cords, avoid overloading outlets, and get old wiring inspected."
+  },
+  {
+    "input": "What should I do if there is a fire involving a laptop overheating?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a phone left under pillow?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a burning smell with no visible flame?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a wildland urban interface?",
+    "output": "Obey evacuation orders, leave early with essential items, keep up-to-date on local alerts, and create defensible space around property. Do not return until authorities say it's safe. Prevention: Follow fire bans, fully extinguish campfires, and clear vegetation around camp sites."
+  },
+  {
+    "input": "What should I do if there is a fire involving a power outage then smell of burning?",
+    "output": "Assess safety, evacuate if the fire is beyond your control, call emergency services, and follow standard fire safety practices like closing doors to slow spread. Prevention: Maintain detectors, have an escape plan, and know how to call emergency services."
+  },
+  {
+    "input": "What should I do if there is a fire involving a candle near decorations?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Keep candles and decorations away from flammable materials and supervise them."
+  },
+  {
+    "input": "What should I do if there is a fire involving a Christmas tree fire?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Keep candles and decorations away from flammable materials and supervise them."
+  },
+  {
+    "input": "What should I do if there is a fire involving a decorative lights overheating?",
+    "output": "Smother small flames if possible, otherwise evacuate. Keep candles and decorations away from flammable materials and never leave them unattended. Prevention: Keep candles and decorations away from flammable materials and supervise them."
+  }
+]
